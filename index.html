@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bootstrap UI Task</title>
+  <!-- ✅ Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .navbar-custom {
+      background-color: #0d6efd; /* Blue color - aap chahe to yahan koi aur color bhi de sakti hain */
+    }
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav-link {
+      color: white;
+    }
+    .navbar-custom .nav-link:hover {
+      color: #ffd700; 
+    }
+    .card-title {
+      color: #0d6efd;
+      font-weight: bold;
+    }
+    .card-text {
+      font-size: 15px;
+      color: #333;
+    }
+    .btn-primary {
+      background-color: #0d6efd;
+      border: none;
+    }
+  
+    .btn-primary:hover {
+      background-color: #004bb1;
+    }
+  </style>
+  
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-custom">
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Sample Image">
+        <div class="card-body">
+          <h5 class="card-title">Product Title</h5>
+          <p class="card-text">This is a short description of the product or service being offered. Customize it as per your brand.</p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">MyBrand</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
